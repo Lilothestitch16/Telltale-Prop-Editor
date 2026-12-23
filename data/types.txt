@@ -1,0 +1,642 @@
+# kind<TAB>type name<TAB>blocked<TAB>...   generated; class layouts verified against engine version CRC32s
+P	__int64	0
+C	ActingAccentPalette::EnumOverrun	1	a4ac7daf	mVal	int32
+C	ActingPaletteGroup::EnumIdleTransition	1	a4ac7daf	mVal	int32
+C	ActorAgentBinding	1	334f300e	mActorName	String
+C	ActorAgentMapper	1	3f5bf308	mActorAgentMap	PropertySet	mActionActors	Set<String,less<String>>
+C	Agent	1	faec777e	mName	String	mNameSymbol	Symbol	mhAgentProps	HandleLock<PropertySet>	mAgentTransientProps	PropertySet	mhRuntimeProps	HandleLock<PropertySet>	mbHidden	bool	mbReferenced	bool	mScriptLockCount	int32	mDoesSceneExportToContentScene	bool
+C	AgentMap	1	733ca3bd	maAgents	Map<String,AgentMap::AgentMapEntry,less<String>>
+C	AgentMap::AgentMapEntry	1	4920266f	mzName	String	mzActor	String	mazModels	Set<String,less<String>>	mazGuides	Set<String,less<String>>	mazStyleIdles	Set<String,less<String>>
+C	AnimatedValueInterface<AnimOrChore>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<bool>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Color>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<CompressedPathBlockingValue::CompressedPathInfoKey>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<float>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Handle<Chore>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Handle<D3DMesh>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Handle<Dlg>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Handle<Font>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Handle<PhonemeTable>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Handle<PropertySet>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Handle<Scene>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Handle<SoundAmbience::AmbienceDefinition>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Handle<SoundBusSnapshot::Snapshot>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Handle<SoundBusSnapshot::SnapshotSuite>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Handle<SoundData>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Handle<SoundEventData>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Handle<SoundEventSnapshotData>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Handle<SoundReverbDefinition>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Handle<T3Texture>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Handle<WalkBoxes>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<int>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<LocationInfo>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<PhonemeKey>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Polar>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Quaternion>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<ScriptEnum>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<SoundEventName<0>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<SoundEventName<1>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<SoundEventName<2>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<String>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Symbol>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<T3VertexBufferSample<T3NormalSampleData,T3HeapAllocator>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<T3VertexBufferSample<T3PositionSampleData,T3HeapAllocator>>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Transform>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<unsigned__int64>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Vector2>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Vector3>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimatedValueInterface<Vector4>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimationConstraintParameters	1	d58b9969	mUseAnimationConstraints	float	mUseSpineEcho	float	mLockToAnimLeftWrist	float	mLockToAnimRightWrist	float	mLockToNodeLeftWrist	float	mLockToNodeRightWrist	float	mLockToAnimLeftWristOffset	Transform	mLockToAnimRightWristOffset	Transform	mLockToNodeLeftWristOffset	Transform	mLockToNodeRightWristOffset	Transform	mUseLimitConstraints	float	mUseBoneLengthConstraints	float
+C	AnimationMixer<LocationInfo>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimationMixer<Transform>	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	AnimationValueInterfaceBase	1	385703cf	mName	Symbol	mFlags	int32
+C	AnimOrChore	1	dc82a3dc	mhAnim	Handle<Animation>	mhChore	Handle<Chore>
+C	AssetCollection	1	00d24cac	mIncludeMasks	DCArray<String>	mExcludeMasks	DCArray<String>	mPreFilter	String
+C	AutoActStatus	1	49590548	m_Status	int32
+C	BallJointKey	1	0972929b	mBoneLengthConstraint__Enabled	bool	mBoneLengthConstraint_RestRelative	bool	mBoneLengthConstraint_NodeMobility	float	mBoneLengthConstraint_ParentMobility	float	mAngleConstraint__Enabled	bool	mAngleConstraint_MaxBendAngle	float	mTranslationConstraint__Enabled	bool	mTranslationConstraint_ReferenceFrame	int32	mTranslationConstraint_MaxVelocity	float	mTranslationConstraint_MaxAcceleration	float	mRotationConstraint__Enabled	bool	mRotationConstraint_ReferenceFrame	int32	mRotationConstraint_MaxBendAngularVelocity	float	mRotationConstraint_MaxBendAngularAcceleration	float
+C	BallTwistJointKey	1	1ac1090a	mBoneLengthConstraint__Enabled	bool	mBoneLengthConstraint_RestRelative	bool	mBoneLengthConstraint_NodeMobility	float	mBoneLengthConstraint_ParentMobility	float	mAngleConstraint__Enabled	bool	mAngleConstraint_MaxBendAngle	float	mAngleConstraint_MinTwistAngle	float	mAngleConstraint_MaxTwistAngle	float	mTranslationConstraint__Enabled	bool	mTranslationConstraint_ReferenceFrame	int32	mTranslationConstraint_MaxVelocity	float	mTranslationConstraint_MaxAcceleration	float	mRotationConstraint__Enabled	bool	mRotationConstraint_ReferenceFrame	int32	mRotationConstraint_MaxBendAngularVelocity	float	mRotationConstraint_MaxBendAngularAcceleration	float	mRotationConstraint_MaxTwistAngularVelocity	float	mRotationConstraint_MaxTwistAngularAcceleration	float
+C	BGM_HeadTurn_Value	1	0a26f5c4	Baseclass_AnimatedValueInterface<Transform>	AnimatedValueInterface<Transform>
+C	BlendEntry	1	7d034dc9	mParameterValues	Vector3	mAnimOrChore	AnimOrChore	mCorrespondencePoints	DCArray<CorrespondencePoint>	mfAnimOrChoreLength	float	mComment	String
+C	BlendGraph::EnumBlendGraphType	1	a4ac7daf	mVal	int32
+C	BlendGraphManager	1	3b21cbaa	mfTransitionTime	float	mIdleAnimOrChore	AnimOrChore	mbUseAnimationMoverData	bool	mhFreewalkStartGraph	Handle<BlendGraph>	mhFreewalkLoopGraph	Handle<BlendGraph>	mhFreewalkStopGraph	Handle<BlendGraph>	mhTurnToFaceGraph	Handle<BlendGraph>	mVersion	int32	mbUseAlgorithmicHeadTurn	bool	mfMaxManualSteeringVelocityInDegrees	float	mfMinManualSteeringVelocityInDegrees	float	mfMaxLeanInPercentVelocity	float	mfMinLeanInPercentVelocity	float	mfWalkSpeedScale	float	mfRunSpeedScale	float
+C	BlendMode	1	a4ac7daf	mVal	int32
+C	BoneContraints	1	2388267e	mBoneType	int32	mHingeAxis	Vector3	mAxisRange	SArray<TRange<float>,3>
+P	bool	0
+C	BoundingBox	0	b6794654	mMin	Vector3	mMax	Vector3
+C	Camera	1	ca26a527	mHFOV	float	mHFOVScale	float	mNearClip	float	mFarClip	float	mDOFNear	float	mDOFFar	float	mDOFNearRamp	float	mDOFFarRamp	float	mDOFNearMax	float	mDOFFarMax	float	mDOFDebug	float	mDOFCoverageBoost	float	mbDOFEnabled	bool	mUseHQDOF	bool	mUseBokeh	bool	mBokehBrightnessDeltaThreshold	float	mBokehBrightnessThreshold	float	mBokehBlurThreshold	float	mBokehMinSize	float	mBokehMaxSize	float	mBokehFalloff	float	mBokehAberrationOffsetsX	Vector3	mBokehAberrationOffsetsY	Vector3	mMaxBokehBufferVertexAmount	float	mFXColorActive	bool	mFXColor	Color	mFXColorOpacity	float	mFXLevelsActive	bool	mFXLevelsBlack	float	mFXLevelsWhite	float	mFXLevelsIntensity	float	mFXRadialBlurActive	bool	mFXRadialBlurInnerRadius	float	mFXRadialBlurOuterRadius	float	mFXRadialBlurIntensity	float	mFXRadialBlurTint	Color	mFXRadialBlurTintIntensity	float	mFXRadialBlurScale	float
+C	CameraFacingTypes	1	9016edcd	mCameraFacingType	int32
+C	CameraSelect	1	6f3411a7	mCameraNames	DCArray<Symbol>
+P	char	0
+C	Chore::EnumExtentsMode	1	a4ac7daf	mVal	int32
+C	ChoreAgent::Attachment	1	0cffd5b9	mbDoAttach	bool	mAttachTo	String	mAttachToNode	String	mAttachPos	Vector3	mAttachQuat	Quaternion	mbAttachPreserveWorldPos	bool	mbLeaveAttachedWhenComplete	bool
+C	ChorecorderParameters	1	5eb3e1ed	mFlags	Flags	mhDialogChore	Handle<Chore>	mhCutChore	Handle<Chore>	mNewCutName	String	mCameraAgentToUse	String	mAgentsToChorecord	Set<String,StringCompareCaseInsensitive>	mChorecordingName	String
+C	ChoreResource::Block	1	58e936a5	mStartTime	float	mEndTime	float	mbLoopingBlock	bool	mScale	float
+C	ClipResourceFilter	1	0e50aec5	mResources	Set<Symbol,less<Symbol>>	mbExclusiveMode	bool
+C	Color	0	3514876c	r	float	g	float	b	float	a	float
+C	CompressedPathBlockingValue::CompressedPathInfoKey	1	252681f2	mFocusAgentName	Symbol	mFocusAgentBoneName	Symbol	mFocusAgentOffset	Vector3	mfDampingFactor	float
+C	CompressedVertexNormalKeys	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	CompressedVertexPositionKeys	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	CorrespondencePoint	1	69ec7846	mFlags	Flags	mEaseOutStartFlags	Flags	mEaseOutEndFlags	Flags	mEaseInStartFlags	Flags	mEaseInEndFlags	Flags	mSteeringFlags	Flags	mTransitionFlags	Flags	mfTime	float	mComment	String
+L	DArray<bool>	1	bool
+L	DArray<int>	1	int
+C	DateStamp	1	90e07795	mSec	uint8	mMin	uint8	mHour	uint8	mMday	uint8	mMon	uint8	mYear	uint8	mWday	uint8	mYday	uint16	mIsdst	uint8
+L	DCArray<BlendEntry>	1	BlendEntry
+L	DCArray<bool>	1	bool
+L	DCArray<ChoreResource::Block>	1	ChoreResource::Block
+L	DCArray<Color>	1	Color
+L	DCArray<CorrespondencePoint>	1	CorrespondencePoint
+L	DCArray<DCArray<PropertySet>>	1	DCArray<PropertySet>
+L	DCArray<DCArray<String>>	1	DCArray<String>
+L	DCArray<DCArray<T3MeshBonePaletteEntry>>	1	DCArray<T3MeshBonePaletteEntry>
+L	DCArray<DCArray<T3MeshLocalTransformEntry>>	1	DCArray<T3MeshLocalTransformEntry>
+L	DCArray<DlgNodeExchange::Entry>	1	DlgNodeExchange::Entry
+L	DCArray<DlgNodeInstanceParallel::ElemInstanceData>	1	DlgNodeInstanceParallel::ElemInstanceData
+L	DCArray<DlgNodeInstanceSequence::ElemInstanceData>	1	DlgNodeInstanceSequence::ElemInstanceData
+L	DCArray<EventStorage::PageEntry>	1	EventStorage::PageEntry
+L	DCArray<float>	1	float
+L	DCArray<Handle<AnimOrChore>>	1	Handle<AnimOrChore>
+L	DCArray<Handle<AudioData>>	1	Handle<AudioData>
+L	DCArray<Handle<Chore>>	1	Handle<Chore>
+L	DCArray<Handle<D3DMesh>>	1	Handle<D3DMesh>
+L	DCArray<Handle<PropertySet>>	1	Handle<PropertySet>
+L	DCArray<Handle<Rules>>	1	Handle<Rules>
+L	DCArray<Handle<Scene>>	1	Handle<Scene>
+L	DCArray<Handle<SoundData>>	1	Handle<SoundData>
+L	DCArray<Handle<T3Texture>>	1	Handle<T3Texture>
+L	DCArray<HandleLock<Scene>>	1	HandleLock<Scene>
+L	DCArray<InputMapper::EventMapping>	1	InputMapper::EventMapping
+L	DCArray<int>	1	int
+L	DCArray<LanguageLookupMap::DlgIDSet>	1	LanguageLookupMap::DlgIDSet
+L	DCArray<LanguageResLocal>	1	LanguageResLocal
+L	DCArray<LogicGroup>	1	LogicGroup
+L	DCArray<Map<String,String,less<String>>>	1	Map<String,String,less<String>>
+L	DCArray<ParticlePropConnect>	1	ParticlePropConnect
+L	DCArray<PreloadPackage::RuntimeDataDialog::DlgObjIdAndStartNodeOffset>	1	PreloadPackage::RuntimeDataDialog::DlgObjIdAndStartNodeOffset
+L	DCArray<Procedural_LookAt::Constraint>	1	Procedural_LookAt::Constraint
+L	DCArray<PropertySet>	1	PropertySet
+L	DCArray<SaveGame::AgentInfo>	1	SaveGame::AgentInfo
+L	DCArray<Skeleton::Entry>	1	Skeleton::Entry
+L	DCArray<SkeletonPoseValue::BoneEntry>	1	SkeletonPoseValue::BoneEntry
+L	DCArray<String>	1	String
+L	DCArray<Symbol>	1	Symbol
+L	DCArray<T3MaterialParameter>	1	T3MaterialParameter
+L	DCArray<T3MaterialPassData>	1	T3MaterialPassData
+L	DCArray<T3MaterialPreShader>	1	T3MaterialPreShader
+L	DCArray<T3MaterialRuntimeProperty>	1	T3MaterialRuntimeProperty
+L	DCArray<T3MaterialStaticParameter>	1	T3MaterialStaticParameter
+L	DCArray<T3MaterialTransform2D>	1	T3MaterialTransform2D
+L	DCArray<T3MeshBoneEntry>	1	T3MeshBoneEntry
+L	DCArray<T3MeshBonePaletteEntry>	1	T3MeshBonePaletteEntry
+L	DCArray<T3MeshLocalTransformEntry>	1	T3MeshLocalTransformEntry
+L	DCArray<T3MeshMaterial>	1	T3MeshMaterial
+L	DCArray<T3MeshMaterialOverride>	1	T3MeshMaterialOverride
+L	DCArray<T3MeshPropertyEntry>	1	T3MeshPropertyEntry
+L	DCArray<T3MeshTexture>	1	T3MeshTexture
+L	DCArray<T3OverlayObjectData_Sprite>	1	T3OverlayObjectData_Sprite
+L	DCArray<T3OverlayObjectData_Text>	1	T3OverlayObjectData_Text
+L	DCArray<T3ToonGradientRegion>	1	T3ToonGradientRegion
+L	DCArray<Transform>	1	Transform
+L	DCArray<unsignedchar>	1	unsignedchar
+L	DCArray<unsignedint>	1	unsignedint
+L	DCArray<unsignedshort>	1	unsignedshort
+L	DCArray<Vector2>	1	Vector2
+L	DCArray<Vector3>	1	Vector3
+L	DCArray<WalkBoxes::Tri>	1	WalkBoxes::Tri
+L	DCArray<WalkBoxes::Vert>	1	WalkBoxes::Vert
+C	DelaunayTriangleSet	1	58f364c5	mTriCount	int32	mVertexCount	int32
+C	DialogInstance::InstanceID	1	e81d7833	mID	int32
+C	DialogItem::EnumPlaybackMode	1	a4ac7daf	mVal	int32
+C	DlgChainHead	1	e4f3846f	Baseclass_DlgObjIDOwner	DlgObjIDOwner	mLink	DlgNodeLink
+C	DlgCondition	1	8b767b69	Baseclass_DlgObjIDOwner	DlgObjIDOwner
+C	DlgConditionInput	1	9499aff7	Baseclass_DlgCondition	DlgCondition
+C	DlgConditionTime	1	35f4bae5	Baseclass_DlgCondition	DlgCondition	mDurationClass	int32	mSeconds	float
+C	DlgDownstreamVisibilityConditions	1	5d7767e2	mNodeTypeFlags	Flags	mMaxNumNodeEvals	int32
+C	DlgLine	1	34c6663c	Baseclass_UID::Owner	UID::Owner	Baseclass_DlgObjIDOwner	DlgObjIDOwner	mLangResProxy	LanguageResProxy
+C	DlgLineCollection	1	59741526	Baseclass_UID::Generator	UID::Generator	mLines	Map<int,DlgLine,less<int>>
+C	DlgNodeCriteria	1	f977c186	mTestType	DlgNodeCriteria::EnumTestT	mFlagsThreshold	DlgNodeCriteria::EnumThresholdT	mCriteriaThreshold	DlgNodeCriteria::EnumThresholdT	mDefaultResult	DlgNodeCriteria::EnumDefaultResultT	mClassFlags	Flags	mClassIDs	Set<int,less<int>>
+C	DlgNodeCriteria::EnumDefaultResultT	1	a4ac7daf	mVal	int32
+C	DlgNodeCriteria::EnumTestT	1	a4ac7daf	mVal	int32
+C	DlgNodeCriteria::EnumThresholdT	1	a4ac7daf	mVal	int32
+C	DlgNodeExchange::Entry	1	f0eaf71c	mID	int32	mType	int32
+C	DlgNodeInstanceParallel::ElemInstanceData	1	44391577	mElemID	DlgObjID
+C	DlgNodeInstanceSequence::ElemInstanceData	1	4612d9dc	mElemID	DlgObjID	miCurNumUsesRemaining	int32
+C	DlgNodeLink	1	2b062207	Baseclass_DlgObjIDOwner	DlgObjIDOwner	mRequiredCCType	int32
+C	DlgObjectPropsMap::GroupDefinition	1	be20beb3	Baseclass_UID::Owner	UID::Owner	mGroupCat	int32	mVer	int32	mhProps	Handle<PropertySet>
+C	DlgObjID	1	5eb0588f	mID	Symbol
+C	DlgObjIDOwner	1	48d2fcbd	mDlgObjID	DlgObjID
+P	double	0
+C	EnlightenModule::EnlightenAdaptiveProbeVolumeSettings	1	1b4d5b74	mQuality	EnlightenModule::EnumeQuality
+C	EnlightenModule::EnlightenAutoProbeVolumeSettings	1	7eadf1e5	mQuality	EnlightenModule::EnumeQuality	mMinProbeSetSize	int32	mMergingThreshold	float	mMinProbeSpacing	int32	mMaxProbeSpacing	int32
+C	EnlightenModule::EnlightenCubemapSettings	1	6c074c9a	mFaceWidth	int32	mBoxOrigin	Vector3
+C	EnlightenModule::EnlightenLightSettings	1	2a2e25d2	mEnlightenSaturation	float	mEnlightenOnly	bool	mCastDynamicEnlightenShadows	bool
+C	EnlightenModule::EnlightenMeshSettings	1	48acff71	mEnlightenLightingMode	EnlightenModule::EnumeInstanceType	mAutoUVSettings	EnlightenModule::EnlightenMeshSettings::AutoUVSettings	mEnlightenQuality	EnlightenModule::EnumeQuality
+C	EnlightenModule::EnlightenMeshSettings::AutoUVSettings	1	af9973a2	mSimplificationMode	EnlightenModule::EnumeSimplifyMode	mMaxDistance	float	mMaxInitialNormalDeviation	float	mMaxGeneralNormalDeviation	float	mExpansionFactor	float	mSignificantAreaRatio	float
+C	EnlightenModule::EnlightenPrimitiveSettings	1	6bcd79b8	mSystemId	String	mEnlightenLightingMode	EnlightenModule::EnumeInstanceType	mEnlightenUpdateMethod	EnlightenModule::EnumeUpdateMethod	mEnlightenQuality	EnlightenModule::EnumeQualityWithDefault
+C	EnlightenModule::EnlightenProbeVolumeSettings	1	efad5c81	mQuality	EnlightenModule::EnumeQuality	mLightmapType	String	mResolution	Vector3
+C	EnlightenModule::EnlightenSystemSettings	1	d7070816	mDefaultQuality	EnlightenModule::EnumeQuality	mAdaptiveProbeResolution	EnlightenModule::EnumeProbeResolution	mDisableEnlighten	bool
+C	EnlightenModule::EnumeAgentUsage	1	a4ac7daf	mVal	int32
+C	EnlightenModule::EnumeAutoUVSimplificationMode	1	a4ac7daf	mVal	int32
+C	EnlightenModule::EnumeBackfaceType	1	a4ac7daf	mVal	int32
+C	EnlightenModule::EnumeDisplayQuality	1	a4ac7daf	mVal	int32
+C	EnlightenModule::EnumeDistributedBuildSystem	1	a4ac7daf	mVal	int32
+C	EnlightenModule::EnumeInstanceType	1	a4ac7daf	mVal	int32
+C	EnlightenModule::EnumeProbeResolution	1	a4ac7daf	mVal	int32
+C	EnlightenModule::EnumeProbeResolutionWithDefault	1	a4ac7daf	mVal	int32
+C	EnlightenModule::EnumeProbeSampleMethod	1	a4ac7daf	mVal	int32
+C	EnlightenModule::EnumeQuality	1	a4ac7daf	mVal	int32
+C	EnlightenModule::EnumeQualityWithDefault	1	a4ac7daf	mVal	int32
+C	EnlightenModule::EnumeRadiositySampleRate	1	a4ac7daf	mVal	int32
+C	EnlightenModule::EnumeSceneOptimisationMode	1	a4ac7daf	mVal	int32
+C	EnlightenModule::EnumeSimplifyMode	1	a4ac7daf	mVal	int32
+C	EnlightenModule::EnumeUpdateMethod	1	a4ac7daf	mVal	int32
+C	EnlightenModule::EnumeUpdateMethodWithDefault	1	a4ac7daf	mVal	int32
+C	EnlightenSignature	1	d18e0754	mSignature	uint64	mMagicNumber	uint32	mVersion	uint32
+C	EnlightenSystem	1	750627eb	mSettings	EnlightenModule::EnlightenSystemSettings
+C	EnumBokehOcclusionType	1	a4ac7daf	mVal	int32
+C	EnumBokehQualityLevel	1	a4ac7daf	mVal	int32
+C	EnumDepthOfFieldType	1	a4ac7daf	mVal	int32
+C	EnumDOFQualityLevel	1	a4ac7daf	mVal	int32
+C	EnumEmitterBoneSelection	1	a4ac7daf	mVal	int32
+C	EnumEmitterColorType	1	a4ac7daf	mVal	int32
+C	EnumEmitterConstraintType	1	a4ac7daf	mVal	int32
+C	EnumEmitterParticleCountType	1	a4ac7daf	mVal	int32
+C	EnumEmittersEnableType	1	a4ac7daf	mVal	int32
+C	EnumEmitterSpawnShape	1	a4ac7daf	mVal	int32
+C	EnumEmitterSpriteAnimationSelection	1	a4ac7daf	mVal	int32
+C	EnumEmitterSpriteAnimationType	1	a4ac7daf	mVal	int32
+C	EnumEmitterTriggerEnable	1	a4ac7daf	mVal	int32
+C	EnumeTangentModes	1	a4ac7daf	mVal	int32
+C	EnumGlowQualityLevel	1	a4ac7daf	mVal	int32
+C	EnumHBAOBlurQuality	1	a4ac7daf	mVal	int32
+C	EnumHBAODeinterleaving	1	a4ac7daf	mVal	int32
+C	EnumHBAOParticipationType	1	a4ac7daf	mVal	int32
+C	EnumHBAOPerPixelNormals	1	a4ac7daf	mVal	int32
+C	EnumHBAOPreset	1	a4ac7daf	mVal	int32
+C	EnumHBAOQualityLevel	1	a4ac7daf	mVal	int32
+C	EnumHBAOResolution	1	a4ac7daf	mVal	int32
+C	EnumHTextAlignmentType	1	a4ac7daf	mVal	int32
+C	EnumLightCellBlendMode	1	a4ac7daf	mVal	int32
+C	EnumMeshDebugRenderType	1	a4ac7daf	mVal	int32
+C	EnumParticleAffectorType	1	a4ac7daf	mVal	int32
+C	EnumParticleGeometryType	1	a4ac7daf	mVal	int32
+C	EnumParticlePropDriver	1	a4ac7daf	mVal	int32
+C	EnumParticlePropModifier	1	a4ac7daf	mVal	int32
+C	EnumParticleSortMode	1	a4ac7daf	mVal	int32
+C	EnumPlatformType	1	a4ac7daf	mVal	int32
+C	EnumRenderAntialiasType	1	a4ac7daf	mVal	int32
+C	EnumRenderLightmapUVGenerationType	1	a4ac7daf	mVal	int32
+C	EnumRenderMaskTest	1	a4ac7daf	mVal	int32
+C	EnumRenderMaskWrite	1	a4ac7daf	mVal	int32
+C	EnumRenderTAAJitterType	1	a4ac7daf	mVal	int32
+C	EnumRenderTextureResolution	1	a4ac7daf	mVal	int32
+C	EnumT3DetailShadingType	1	a4ac7daf	mVal	int32
+C	EnumT3LightEnvBakeOnStatic	1	a4ac7daf	mVal	int32
+C	EnumT3LightEnvEnlightenBakeBehavior	1	a4ac7daf	mVal	int32
+C	EnumT3LightEnvGroup	1	a4ac7daf	mVal	int32
+C	EnumT3LightEnvLODBehavior	1	a4ac7daf	mVal	int32
+C	EnumT3LightEnvMobility	1	a4ac7daf	mVal	int32
+C	EnumT3LightEnvShadowQuality	1	a4ac7daf	mVal	int32
+C	EnumT3LightEnvShadowType	1	a4ac7daf	mVal	int32
+C	EnumT3LightEnvType	1	a4ac7daf	mVal	int32
+C	EnumT3MaterialLightModelType	1	a4ac7daf	mVal	int32
+C	EnumT3MaterialLODFullyRough	1	a4ac7daf	mVal	int32
+C	EnumT3MaterialNormalSpaceType	1	a4ac7daf	mVal	int32
+C	EnumT3MaterialSwizzleType	1	a4ac7daf	mVal	int32
+C	EnumT3NPRSpecularType	1	a4ac7daf	mVal	int32
+C	EnumTextOrientationType	1	a4ac7daf	mVal	int32
+C	EnumTonemapType	1	a4ac7daf	mVal	int32
+C	EnumVTextAlignmentType	1	a4ac7daf	mVal	int32
+C	EventStorage::PageEntry	1	b59b0682	mhPage	Handle<EventStoragePage>	mMaxEventID	uint32
+C	FileNameBase	1	8f9647f3	mFileName	Symbol
+C	FilterArea	1	ad1c78a0	mText	String
+C	Flags	0	0527d6bf	mFlags	int32
+C	FlagsT3LightEnvGroupSet	1	4474a3f4	mFlags	Flags
+P	float	0
+C	Font::GlyphInfo	1	3fe91201	mTexturePage	int32	mChannel	int32	mGlyph	TRect<float>	mWidth	float	mHeight	float	mXOffset	float	mYOffset	float	mXAdvance	float
+C	FontTool::EnumLanguageSet	1	a4ac7daf	mVal	int32
+C	Footsteps2::FootstepBank	1	0ed85b50	mEventName	SoundEventName<0>	mMaterialMap	Map<SoundFootsteps::EnumMaterial,SoundEventName<0>,less<SoundFootsteps::EnumMaterial>>
+C	FootSteps::FootstepBank	1	bdcee63c	mSounds	DCArray<Handle<SoundData>>	mMaterialFootsteps	Map<SoundFootsteps::EnumMaterial,DCArray<Handle<SoundData>>,less<SoundFootsteps::EnumMaterial>>
+C	GFXPlatformAttributeParams	1	d85fd5d3	mAttribute	int32	mFormat	int32	mAttributeIndex	uint32	mBufferIndex	uint32	mBufferOffset	uint32
+H	Handle<ActorAgentMapper>	1
+H	Handle<AgentMap>	1
+H	Handle<Animation>	1
+H	Handle<AnimOrChore>	1
+H	Handle<AudioData>	1
+H	Handle<BlendGraph>	1
+H	Handle<BlendGraphManager>	1
+H	Handle<BlendMode>	1
+H	Handle<Chore>	1
+H	Handle<D3DMesh>	1
+H	Handle<D3DTexture>	1
+H	Handle<DialogResource>	1
+H	Handle<Dlg>	1
+H	Handle<EventStorage>	1
+H	Handle<EventStoragePage>	1
+H	Handle<Font>	1
+H	Handle<InputMapper>	1
+H	Handle<LanguageDatabase>	1
+H	Handle<LanguageResource>	1
+H	Handle<LightProbeData>	1
+H	Handle<LocomotionDB>	1
+H	Handle<ParticleProperties>	1
+H	Handle<ParticleSprite>	1
+H	Handle<PhonemeTable>	1
+H	Handle<PhysicsData>	1
+H	Handle<PhysicsObject>	1
+H	Handle<PreloadPackage::RuntimeDataDialog>	1
+H	Handle<PreloadPackage::RuntimeDataScene>	1
+H	Handle<PropertySet>	1
+H	Handle<ResourceBundle>	1
+H	Handle<ResourceGroupInfo>	1
+H	Handle<Rule>	1
+H	Handle<Rules>	1
+H	Handle<SaveGame>	1
+H	Handle<Scene>	1
+H	Handle<Skeleton>	1
+H	Handle<SoundAmbience::AmbienceDefinition>	1
+H	Handle<SoundBusSnapshot::Snapshot>	1
+H	Handle<SoundBusSnapshot::SnapshotSuite>	1
+H	Handle<SoundData>	1
+H	Handle<SoundEventBankDummy>	1
+H	Handle<SoundEventData>	1
+H	Handle<SoundEventSnapshotData>	1
+H	Handle<SoundReverbDefinition>	1
+H	Handle<StyleGuide>	1
+H	Handle<StyleGuideRef>	1
+H	Handle<StyleIdleTransitionsRes>	1
+H	Handle<T3EffectBinary>	1
+H	Handle<T3EffectPreloadPackage>	1
+H	Handle<T3OverlayData>	1
+H	Handle<T3Texture>	1
+H	Handle<TransitionMap>	1
+H	Handle<VoiceData>	1
+H	Handle<WalkBoxes>	1
+H	HandleLock<Animation>	1
+H	HandleLock<LanguageRes>	1
+H	HandleLock<LanguageResource>	1
+H	HandleLock<PropertySet>	1
+H	HandleLock<Scene>	1
+H	HandleLock<Skeleton>	1
+C	HandleObjectInfo	1	b7674c21	mObjectName	Symbol	mFlags	Flags
+C	HingeJointKey	1	c2e59796	mBoneLengthConstraint__Enabled	bool	mBoneLengthConstraint_RestRelative	bool	mBoneLengthConstraint_NodeMobility	float	mBoneLengthConstraint_ParentMobility	float	mAngleConstraint__Enabled	bool	mAngleConstraint_MinBendAngle	float	mAngleConstraint_MaxBendAngle	float	mTranslationConstraint__Enabled	bool	mTranslationConstraint_ReferenceFrame	int32	mTranslationConstraint_MaxVelocity	float	mTranslationConstraint_MaxAcceleration	float	mRotationConstraint__Enabled	bool	mRotationConstraint_ReferenceFrame	int32	mRotationConstraint_MaxBendAngularVelocity	float	mRotationConstraint_MaxBendAngularAcceleration	float
+C	IdleSlotDefaults	1	17b8e463	mTransitionInDefault	IdleTransitionSettings	mTransitionDefault	IdleTransitionSettings	mTransitionOutDefault	IdleTransitionSettings	mBasePriority	int32	mSlotFriendlyName	Symbol
+C	IdleTransitionSettings	1	1531c4ec	mTransitionTime	float	mTransitionStyleDummy	int32
+C	InputMapper	1	af259fc8	mName	String	mMappedEvents	DCArray<InputMapper::EventMapping>
+C	InputMapper::EventMapping	1	41fdeeb9	mInputCode	int32	mEvent	int32	mScriptFunction	String	mControllerIndexOverride	int32
+P	int	0
+P	int16	0
+P	int32	0
+P	int64	0
+P	int8	0
+C	LanguageDatabase	1	1e916a8e	mLanguageResources	Map<int,LanguageResource,less<int>>	mName	String
+C	LanguageLookupMap	1	f4cffc84	mIDSets	DCArray<LanguageLookupMap::DlgIDSet>
+C	LanguageLookupMap::DlgIDSet	1	b7c552f2	mIDRange	TRange<unsignedint>	mAdditionalIDs	Set<unsignedint,less<unsignedint>>	mhDlg	Handle<Dlg>
+C	LanguageRes	1	deef0810	mResName	Symbol	mID	uint32	mIDAlias	uint32	mhAnimation	Handle<Animation>	mhVoiceData	Handle<SoundData>	mLocalData	DCArray<LanguageResLocal>	mLengthOverride	float	mResolvedLocalData	LanguageResLocal	mRecordingStatus	RecordingUtils::EnumRecordingStatus	mFlags	Flags
+C	LanguageResLocal	1	f877eeae	mPrefix	String	mText	String	mLocalInfo	LocalizeInfo
+C	LanguageResource	1	fc8b435d	mId	int32	mPrefix	String	mText	String	mhAnimation	Handle<Animation>	mhVoiceData	Handle<SoundData>	mShared	bool	mAllowSharing	bool	mbNoAnim	bool	mFlags	Flags
+C	LanguageResProxy	1	bb7049f1	mID	uint32
+C	LightInstance	1	7a04bf7e	mColor	Color	mIntensity	float	mDiffuseIntensity	float	mSpecularIntensity	float	mCellBand0Color	Color	mCellBand1Color	Color	mCellBand2Color	Color	mCellBand3Color	Color	mNPRSpecularIntensity	float	mCellBlendMode	EnumLightCellBlendMode	mCellBlendWeight	float	mMaxDistance	float	mDimmer	float	mColorCorrection	float	mLightType	LightType	mGroups	Set<Symbol,less<Symbol>>	mbDynamicOnLightMap	bool	mLightBlendMask	float
+C	LightProbeData	1	d8fcd736	mName	String	mVersion	int32	mTetrahedralMeshData	TetrahedralMeshData
+C	LightType	1	8fc4fe52	mLightType	int32
+C	LinkedBallTwistJointKey	1	1e60267e	mBoneLengthConstraint__Enabled	bool	mBoneLengthConstraint_RestRelative	bool	mBoneLengthConstraint_NodeMobility	float	mBoneLengthConstraint_ParentMobility	float	mAngleConstraint__Enabled	bool	mAngleConstraint_MaxBendAngle	float	mAngleConstraint_MinTwistAngle	float	mAngleConstraint_MaxTwistAngle	float	mTranslationConstraint__Enabled	bool	mTranslationConstraint_ReferenceFrame	int32	mTranslationConstraint_MaxVelocity	float	mTranslationConstraint_MaxAcceleration	float	mRotationConstraint__Enabled	bool	mRotationConstraint_ReferenceFrame	int32	mRotationConstraint_MaxBendAngularVelocity	float	mRotationConstraint_MaxBendAngularAcceleration	float	mRotationConstraint_MaxTwistAngularVelocity	float	mRotationConstraint_MaxTwistAngularAcceleration	float	mLinkBendConstraint__Enabled	bool	mLinkBendConstraint_Strength	float	mLinkBendConstraint_EchoDelay	float	mLinkTwistConstraint__Enabled	bool	mLinkTwistConstraint_Strength	float	mLinkTwistConstraint_EchoDelay	float
+C	LipSync	1	3f74aaca	mCurrentKey	PhonemeKey
+C	LipSync2	1	97f5b05b	mhPhonemeTable	Handle<PhonemeTable>
+L	List<bool>	1	bool
+L	List<Color>	1	Color
+L	List<DCArray<String>>	1	DCArray<String>
+L	List<float>	1	float
+L	List<Handle<AnimOrChore>>	1	Handle<AnimOrChore>
+L	List<Handle<AudioData>>	1	Handle<AudioData>
+L	List<Handle<Chore>>	1	Handle<Chore>
+L	List<Handle<D3DMesh>>	1	Handle<D3DMesh>
+L	List<Handle<PropertySet>>	1	Handle<PropertySet>
+L	List<Handle<Rules>>	1	Handle<Rules>
+L	List<Handle<Scene>>	1	Handle<Scene>
+L	List<Handle<SoundData>>	1	Handle<SoundData>
+L	List<Handle<T3Texture>>	1	Handle<T3Texture>
+L	List<HandleLock<Scene>>	1	HandleLock<Scene>
+L	List<int>	1	int
+L	List<List<PropertySet>>	1	List<PropertySet>
+L	List<Map<String,String,less<String>>>	1	Map<String,String,less<String>>
+L	List<PropertySet>	1	PropertySet
+L	List<String>	1	String
+L	List<T3ToonGradientRegion>	1	T3ToonGradientRegion
+L	List<unsignedint>	1	unsignedint
+L	List<Vector3>	1	Vector3
+C	Localization::Language	1	342d6ad8	mName	String	mDisplayText	String	mPlatformToSyncFSLocation	Map<String,String,less<String>>	mPlatformToSubgroupToAudioSyncFSLocation	Map<String,Map<String,String,less<String>>,less<String>>	mSubgroupToResourceSetName	Map<String,String,less<String>>	mAudioResourceSetName	String	mIndex	uint32	mVersionNumber	uint32	mAudioVersionNumber	uint32	mFlags	Flags
+C	LocalizeInfo	1	4474a3f4	mFlags	Flags
+C	LocationInfo	1	1f3123f6	mAttachmentAgent	String	mAttachmentNode	Symbol	mInitialLocalTransform	Transform
+C	LogicGroup	1	041ca8ac	mOperator	int32	mItems	Map<String,LogicGroup::LogicItem,less<String>>	mLogicGroups	DCArray<LogicGroup>	mGroupOperator	int32	mType	int32	mName	String
+C	LogicGroup::LogicItem	1	09c73466	Baseclass_PropertySet	PropertySet	mName	String	mKeyNegateList	Map<Symbol,bool,less<Symbol>>	mKeyComparisonList	Map<Symbol,int,less<Symbol>>	mKeyActionList	Map<Symbol,int,less<Symbol>>	mReferenceKeyList	DCArray<String>
+P	long	0
+M	Map<DlgObjID,int,DlgObjIDLess>	1	DlgObjID	int
+M	Map<int,DCArray<unsignedint>,less<int>>	1	int	DCArray<unsignedint>
+M	Map<int,DlgLine,less<int>>	1	int	DlgLine
+M	Map<int,int,less<int>>	1	int	int
+M	Map<int,LanguageResource,less<int>>	1	int	LanguageResource
+M	Map<int,PropertySet,less<int>>	1	int	PropertySet
+M	Map<int,String,less<int>>	1	int	String
+M	Map<int,Symbol,less<int>>	1	int	Symbol
+M	Map<int,unsignedint,less<int>>	1	int	unsignedint
+M	Map<SoundFootsteps::EnumMaterial,DCArray<Handle<SoundData>>,less<SoundFootsteps::EnumMaterial>>	1	SoundFootsteps::EnumMaterial	DCArray<Handle<SoundData>>
+M	Map<SoundFootsteps::EnumMaterial,SoundEventName<0>,less<SoundFootsteps::EnumMaterial>>	1	SoundFootsteps::EnumMaterial	SoundEventName<0>
+M	Map<String,AgentMap::AgentMapEntry,less<String>>	1	String	AgentMap::AgentMapEntry
+M	Map<String,AnimOrChore,less<String>>	1	String	AnimOrChore
+M	Map<String,bool,less<String>>	1	String	bool
+M	Map<String,ChorecorderParameters,less<String>>	1	String	ChorecorderParameters
+M	Map<String,ClipResourceFilter,StringCompareCaseInsensitive>	1	String	ClipResourceFilter
+M	Map<String,DCArray<String>,less<String>>	1	String	DCArray<String>
+M	Map<String,DCArray<unsignedchar>,less<String>>	1	String	DCArray<unsignedchar>
+M	Map<String,float,less<String>>	1	String	float
+M	Map<String,Handle<PropertySet>,less<String>>	1	String	Handle<PropertySet>
+M	Map<String,int,less<String>>	1	String	int
+M	Map<String,LogicGroup::LogicItem,less<String>>	1	String	LogicGroup::LogicItem
+M	Map<String,Map<String,DCArray<String>,less<String>>,less<String>>	1	String	Map<String,DCArray<String>,less<String>>
+M	Map<String,Map<String,String,less<String>>,less<String>>	1	String	Map<String,String,less<String>>
+M	Map<String,PhonemeTable::PhonemeEntry,less<String>>	1	String	PhonemeTable::PhonemeEntry
+M	Map<String,PropertySet,less<String>>	1	String	PropertySet
+M	Map<String,Set<String,less<String>>,less<String>>	1	String	Set<String,less<String>>
+M	Map<String,Set<Symbol,less<Symbol>>,less<String>>	1	String	Set<Symbol,less<Symbol>>
+M	Map<String,Set<Symbol,less<Symbol>>,StringCompareCaseInsensitive>	1	String	Set<Symbol,less<Symbol>>
+M	Map<String,SoundBusSystem::BusDescription,less<String>>	1	String	SoundBusSystem::BusDescription
+M	Map<String,String,less<String>>	1	String	String
+M	Map<String,StyleGuideRef,less<String>>	1	String	StyleGuideRef
+M	Map<String,Vector3,less<String>>	1	String	Vector3
+M	Map<Symbol,bool,less<Symbol>>	1	Symbol	bool
+M	Map<Symbol,DCArray<LanguageResLocal>,less<Symbol>>	1	Symbol	DCArray<LanguageResLocal>
+M	Map<Symbol,float,less<Symbol>>	1	Symbol	float
+M	Map<Symbol,Footsteps2::FootstepBank,less<Symbol>>	1	Symbol	Footsteps2::FootstepBank
+M	Map<Symbol,FootSteps::FootstepBank,less<Symbol>>	1	Symbol	FootSteps::FootstepBank
+M	Map<Symbol,Handle<SoundBusSnapshot::Snapshot>,less<Symbol>>	1	Symbol	Handle<SoundBusSnapshot::Snapshot>
+M	Map<Symbol,int,less<Symbol>>	1	Symbol	int
+M	Map<Symbol,Localization::Language,less<Symbol>>	1	Symbol	Localization::Language
+M	Map<Symbol,Map<Symbol,int,less<Symbol>>,less<Symbol>>	1	Symbol	Map<Symbol,int,less<Symbol>>
+M	Map<Symbol,PhonemeTable::PhonemeEntry,less<Symbol>>	1	Symbol	PhonemeTable::PhonemeEntry
+M	Map<Symbol,PreloadPackage::ResourceSeenTimes,less<Symbol>>	1	Symbol	PreloadPackage::ResourceSeenTimes
+M	Map<Symbol,PropertySet,less<Symbol>>	1	Symbol	PropertySet
+M	Map<Symbol,SoundBankWaveMapEntry,less<Symbol>>	1	Symbol	SoundBankWaveMapEntry
+M	Map<Symbol,String,less<Symbol>>	1	Symbol	String
+M	Map<Symbol,Symbol,less<Symbol>>	1	Symbol	Symbol
+M	Map<unsignedint,Font::GlyphInfo,less<unsignedint>>	1	unsignedint	Font::GlyphInfo
+M	Map<unsignedint,LanguageRes,less<unsignedint>>	1	unsignedint	LanguageRes
+M	Map<unsignedint,Set<Symbol,less<Symbol>>,less<unsignedint>>	1	unsignedint	Set<Symbol,less<Symbol>>
+M	Map<unsignedlong,Font::GlyphInfo,less<unsignedlong>>	1	unsignedlong	Font::GlyphInfo
+M	Map<unsignedlong,LanguageRes,less<unsignedlong>>	1	unsignedlong	LanguageRes
+C	MeshSceneEnlightenData	1	74040909	mSystemName	Symbol	mUVTransform	Vector4	mFlags	Flags
+C	MetaVersionInfo	1	d9abb44f	mTypeSymbolCrc	uint64	mVersionCrc	uint32
+C	MovieCaptureInfo	1	9b3cdd42	mFPS	int32	mCType	MovieCaptureInfo::EnumCompressorType
+C	MovieCaptureInfo::EnumCompressorType	1	a4ac7daf	mVal	int32
+C	NavCam::EnumMode	1	a4ac7daf	mVal	int32
+C	ParticleLODKey	1	c1a46b8e	mCountScale	float	mStrideScale	float	mDivisionScale	float	mLifeScale	float
+C	ParticlePropConnect	1	648d0f6c	mDriveType	int32	mDriveMin	float	mDriveMax	float	mModType	int32	mModMin	float	mModMax	float	mInvert	bool
+C	ParticleProperties::AnimationParams	1	8095bb81	mPositionMin	Vector3	mPositionMax	Vector3
+C	PathTo	1	eacce448	mEnablePathing	bool	mDistanceTraveled	float	mMaxPathLength	float	mRadius	float	mAvoidanceRadius	float	mRadius	float	mUseDir	Vector3
+C	PerAgentClipResourceFilter	1	cc967a2c	mIncludedAgents	Map<String,ClipResourceFilter,StringCompareCaseInsensitive>	mExcludedAgents	Set<String,StringCompareCaseInsensitive>	mbExclusiveMode	bool
+C	PhonemeKey	1	d7ddf5e9	mPhoneme	Symbol	mFadeInTime	float	mHoldTime	float	mFadeOutTime	float	mTargetContribution	float
+C	PhonemeTable	1	9f272018	mName	String	mContributionScaler	float	mAnimations	Map<Symbol,PhonemeTable::PhonemeEntry,less<Symbol>>
+C	PhonemeTable::PhonemeEntry	1	9d607173	mAnimation	AnimOrChore	mContributionScalar	float	mTimeScalar	float
+C	PhysicsObject	1	272a3670	mbEnabledPropertyOn	bool	mCollisionType	int32	mBoundingVolumeType	int32	mfBoundingVolumeScalingFactor	float
+C	PhysicsObject::EnumePhysicsBoundingVolumeType	1	a4ac7daf	mVal	int32
+C	PhysicsObject::EnumePhysicsCollisionType	1	a4ac7daf	mVal	int32
+C	PivotJointKey	1	4ae1be55	mBoneLengthConstraint__Enabled	bool	mBoneLengthConstraint_RestRelative	bool	mBoneLengthConstraint_NodeMobility	float	mBoneLengthConstraint_ParentMobility	float	mAngleConstraint__Enabled	bool	mAngleConstraint_MinHorizontalBendAngle	float	mAngleConstraint_MaxHorizontalBendAngle	float	mAngleConstraint_MinVerticalBendAngle	float	mAngleConstraint_MaxVerticalBendAngle	float	mTranslationConstraint__Enabled	bool	mTranslationConstraint_ReferenceFrame	int32	mTranslationConstraint_MaxVelocity	float	mTranslationConstraint_MaxAcceleration	float	mRotationConstraint__Enabled	bool	mRotationConstraint_ReferenceFrame	int32	mRotationConstraint_MaxBendAngularVelocity	float	mRotationConstraint_MaxBendAngularAcceleration	float
+C	PlaceableBallTwistJointKey	1	5398a269	mBoneLengthConstraint__Enabled	bool	mBoneLengthConstraint_RestRelative	bool	mBoneLengthConstraint_NodeMobility	float	mBoneLengthConstraint_ParentMobility	float	mAngleConstraint__Enabled	bool	mAngleConstraint_MaxBendAngle	float	mAngleConstraint_MinTwistAngle	float	mAngleConstraint_MaxTwistAngle	float	mPlacementLockToAnimConstraint__Enabled	bool	mPlacementLockToAnimConstraint_LockMode	int32	mPlacementLockToNodeConstraint__Enabled	bool	mPlacementLockToNodeConstraint_Node	int32	mPlacementLockToNodeConstraint_LockMode	int32	mTranslationConstraint__Enabled	bool	mTranslationConstraint_ReferenceFrame	int32	mTranslationConstraint_MaxVelocity	float	mTranslationConstraint_MaxAcceleration	float	mRotationConstraint__Enabled	bool	mRotationConstraint_ReferenceFrame	int32	mRotationConstraint_MaxBendAngularVelocity	float	mRotationConstraint_MaxBendAngularAcceleration	float	mRotationConstraint_MaxTwistAngularVelocity	float	mRotationConstraint_MaxTwistAngularAcceleration	float
+C	PlaybackController	1	546c993f	mName	Symbol	mLength	float	mTime	float	mTimeScale	float	mContribution	float	mSoundVolume	float	mAdditiveMix	float	mFlags	Flags	mLoops	int32	mPriority	int32
+C	Polar	1	ba79b516	mR	float	mTheta	float	mPhi	float
+C	PreloadPackage::ResourceSeenTimes	1	dca8ccd3	mfEarliest	float	mfLatest	float	mAdditionalScenes	Set<Symbol,less<Symbol>>
+C	PreloadPackage::RuntimeDataDialog::DlgObjIdAndStartNodeOffset	1	ed26479c	mID	DlgObjID	mOffset	PreloadPackage::StartNodeOffset
+C	PreloadPackage::StartNodeOffset	1	c411b1c2	mStartNodeChain	DlgObjID	fStartTimeSeconds	float	mfMinDurationToPreload	float
+C	Procedural_LookAt::Constraint	1	c50103a2	mMaxLeftRight	float	mMinLeftRight	float	mMaxUp	float	mMinUp	float	mLeftRightFixedOffsset	float	mUpDownFixedOffsset	float
+C	Procedural_LookAt::EnumLookAtComputeStage	1	a4ac7daf	mVal	int32
+S	PropertySet	1
+C	Quaternion	0	5ceac057	x	float	y	float	z	float	w	float
+C	RecordingUtils::EnumRecordingStatus	1	a4ac7daf	mVal	int32
+C	Rect	0	21bdcb39	left	int32	right	int32	top	int32	bottom	int32
+C	RenderObject_Decal	1	b2c32482	Baseclass_RenderObjectInterface	RenderObjectInterface
+C	RenderObject_PostMaterial	1	b2c32482	Baseclass_RenderObjectInterface	RenderObjectInterface
+C	RenderObject_Text	1	a7bc7355	mFlags	Flags	mhFont	Handle<Font>	mbDraw	bool	mTextValue	String	mScale	float	mScaleNonProportional	Vector3	mColor	Color	mShadowColor	Color	mbWorldSpaceZ	bool	mTextAlphaScale	float	mBackgroundAlphaScale	float
+C	RenderObject_Text2	1	54c1ec5a	mName	Symbol	mRenderLayer	int32	mRenderDirty	uint32	mRenderCategory	uint32
+C	RenderObjectInterface	1	54c1ec5a	mName	Symbol	mRenderLayer	int32	mRenderDirty	uint32	mRenderCategory	uint32
+C	RenderSwizzleParams	1	5b484905	mSwizzle[0]	uint8	mSwizzle[1]	uint8	mSwizzle[2]	uint8	mSwizzle[3]	uint8
+C	ResourceBundle	1	5a585c97	mVersion	int32
+C	ResourceGroupInfo	1	5d10bae4	mColor	Color	mPriority	int32
+C	ResourceGroups	1	f3e3979e	mGroups	Map<Symbol,float,less<Symbol>>
+C	RootKey	1	3a896e63	mTranslationConstraint__Enabled	bool	mTranslationConstraint_MaxVelocity	float	mTranslationConstraint_MaxAcceleration	float	mRotationConstraint__Enabled	bool	mRotationConstraint_MaxBendAngularVelocity	float	mRotationConstraint_MaxBendAngularAcceleration	float	mRotationConstraint_MaxTwistAngularVelocity	float	mRotationConstraint_MaxTwistAngularAcceleration	float
+A	SArray<float,3>	1	float	3
+A	SArray<Handle<T3Texture>,1>	1	Handle<T3Texture>	1
+A	SArray<int,3>	1	int	3
+A	SArray<TRange<float>,3>	1	TRange<float>	3
+A	SArray<unsignedchar,32>	1	unsignedchar	32
+A	SArray<unsignedint,3>	1	unsignedint	3
+A	SArray<WalkBoxes::Edge,3>	1	WalkBoxes::Edge	3
+C	SaveGame::AgentInfo	1	5c9f9d09	mAgentName	Symbol	mSceneName	Symbol	mPosition	Vector3	mQuaternion	Quaternion	mbAttached	bool	mAttachedToAgent	Symbol	mAttachedToNode	Symbol
+C	Scene::AgentInfo	1	98207049	mAgentName	String	mAgentSceneProps	PropertySet
+C	Scene::AgentQualitySettings	1	4474a3f4	mFlags	Flags
+C	ScriptEnum	1	dcacf87c	mCurValue	String
+C	ScriptEnum:AIAgentState	1	dcacf87c	mCurValue	String
+C	ScriptEnum:AIDummyPos	1	dcacf87c	mCurValue	String
+C	ScriptEnum:AIPatrolType	1	dcacf87c	mCurValue	String
+C	ScriptEnum:BlendTypes	1	dcacf87c	mCurValue	String
+C	ScriptEnum:ChaseForwardVector	1	dcacf87c	mCurValue	String
+C	ScriptEnum:ControllerButtons	1	dcacf87c	mCurValue	String
+C	ScriptEnum:DialogMode	1	dcacf87c	mCurValue	String
+C	ScriptEnum:DraxFollowing	1	dcacf87c	mCurValue	String
+C	ScriptEnum:GamepadButton	1	dcacf87c	mCurValue	String
+C	ScriptEnum:GrootFlowers	1	dcacf87c	mCurValue	String
+C	ScriptEnum:KamariaAdvice	1	dcacf87c	mCurValue	String
+C	ScriptEnum:LastVisited	1	dcacf87c	mCurValue	String
+C	ScriptEnum:LightComposerCameraZone	1	dcacf87c	mCurValue	String
+C	ScriptEnum:LightComposerLightSourceQuadrant	1	dcacf87c	mCurValue	String
+C	ScriptEnum:LightComposerNodeLocation	1	dcacf87c	mCurValue	String
+C	ScriptEnum:MenuAlignment	1	dcacf87c	mCurValue	String
+C	ScriptEnum:MenuVerticalAlignment	1	dcacf87c	mCurValue	String
+C	ScriptEnum:QTE_Type	1	dcacf87c	mCurValue	String
+C	ScriptEnum:ReticleActions	1	dcacf87c	mCurValue	String
+C	ScriptEnum:ReticleDisplayMode	1	dcacf87c	mCurValue	String
+C	ScriptEnum:RoomFrom	1	dcacf87c	mCurValue	String
+C	ScriptEnum:RoomTo	1	dcacf87c	mCurValue	String
+C	ScriptEnum:StruggleType	1	dcacf87c	mCurValue	String
+C	ScriptEnum:TextColorStyle	1	dcacf87c	mCurValue	String
+C	ScriptEnum:UseableType	1	dcacf87c	mCurValue	String
+C	ScriptEnum:WhatTellGamoraPostFlashback	1	dcacf87c	mCurValue	String
+C	ScriptEnum:WhatTellNebulaThroneRoomGamora	1	dcacf87c	mCurValue	String
+C	ScriptEnum:WhatTellNebulaTrainingRoomGamora	1	dcacf87c	mCurValue	String
+C	ScriptEnum:WhatTellThanosTrainingRoomGamora	1	dcacf87c	mCurValue	String
+C	ScriptEnum:WhatTellThanosTrainingRoomNebula	1	dcacf87c	mCurValue	String
+C	ScriptEnum:WormName	1	dcacf87c	mCurValue	String
+C	Selectable	1	235506e7	mbGameSelectable	bool	mSelectionOrder	int32	mBoundingBox	BoundingBox
+L	Set<Color,less<Color>>	1	Color
+L	Set<int,less<int>>	1	int
+L	Set<String,less<String>>	1	String
+L	Set<String,StringCompareCaseInsensitive>	1	String
+L	Set<Symbol,less<Symbol>>	1	Symbol
+L	Set<unsignedint,less<unsignedint>>	1	unsignedint
+P	short	0
+C	SingleQuaternionValue	1	71efb71e	Baseclass_AnimationValueInterfaceBase	AnimationValueInterfaceBase
+C	Skeleton	1	5d2bab5b	mEntries	DCArray<Skeleton::Entry>
+C	Skeleton::Entry	1	25271350	mJointName	Symbol	mParentName	Symbol	mParentIndex	int32	mMirrorBoneName	Symbol	mMirrorBoneIndex	int32	mLocalPos	Vector3	mLocalQuat	Quaternion	mRestXform	Transform	mGlobalTranslationScale	Vector3	mLocalTranslationScale	Vector3	mAnimTranslationScale	Vector3	mResourceGroupMembership	Map<Symbol,float,less<Symbol>>	mConstraints	BoneContraints	mFlags	Flags
+C	SkeletonPoseValue::BoneEntry	1	6b3a320d	mName	Symbol	mFlags	uint32
+C	SoundBankWaveMap	1	3ce71e7e	mWaveMap	Map<Symbol,SoundBankWaveMapEntry,less<Symbol>>
+C	SoundBankWaveMapEntry	1	9fe79db8	fLengthSeconds	float	strFileName	String
+C	SoundBusSnapshot::Snapshot	1	3e1977ab	mfFadeTime	float	mBusVolumes	Map<Symbol,float,less<Symbol>>
+C	SoundBusSnapshot::SnapshotSuite	1	3dda8231	mSnapshotMap	Map<Symbol,Handle<SoundBusSnapshot::Snapshot>,less<Symbol>>
+C	SoundBusSystem::BusDescription	1	bb0c92e7	fVolumedB	float	fReverbWetLeveldB	float	fLowPassFrequencyCutoff	float	fHighPassFrequencyCutoff	float	bEnableLowPass	bool	bEnableHighPass	bool	children	Map<String,SoundBusSystem::BusDescription,less<String>>	autoAssignPatternCollection	AssetCollection
+C	SoundEventBankMap	1	e6b8cdfb	mBankMap	Map<String,DCArray<String>,less<String>>	mbLoadAllBanksGlobally	bool
+C	SoundEventName<0>	1	083ca24b	Baseclass_SoundEventNameBase	SoundEventNameBase
+C	SoundEventName<1>	1	083ca24b	Baseclass_SoundEventNameBase	SoundEventNameBase
+C	SoundEventName<2>	1	083ca24b	Baseclass_SoundEventNameBase	SoundEventNameBase
+C	SoundEventNameBase	1	673baa8b	mEventGuid	Symbol	mEventDisplayName	Symbol
+C	SoundFootsteps::EnumMaterial	1	a4ac7daf	mVal	int32
+C	SoundReverbDefinition	1	9315ec1f	mbEnabled	bool	mfRoomEffectLevel	float	mfRoomEffectLevelHighFrequency	float	mfRoomEffectLevelLowFrequency	float	mfDecayTime	float	mfDecayHighFrequencyRatio	float	mfReflections	float	mfReflectionsDelay	float	mfReverb	float	mfReverbDelay	float	mfHighFrequencyReference	float	mfLowFrequencyReference	float	mfDiffusion	float	mfDensity	float
+C	SoundReverbPreset	1	4f0eecb0	mPreset	int32
+C	Sphere	1	522d04f4	mCenter	Vector3	mRadius	float
+P	String	1
+C	StringFilter	1	74d60dd1	mFilterStrings	Set<String,less<String>>
+C	StyleGuideRef	1	0bf183b7	mhStyleGuide	Handle<StyleGuide>	mPaletteClassUID	int32	mPaletteClassGroupUID	int32	mOverridden	bool	mPaletteClassIndex	int32	mPalettesUsed	DArray<bool>
+C	StyleIdleTransitionsRes	1	bfb0ee6b	mGuideName	String
+C	Subtitle	1	7175c47c	mhLanguageResource	HandleLock<LanguageResource>	mhLanguageRes	HandleLock<LanguageRes>
+P	Symbol	0
+C	T3LightCinematicRigLOD	1	4474a3f4	mFlags	Flags
+C	T3LightEnvInternalData	1	576a0041	mEntryForQuality[0]	T3LightEnvInternalData::QualityEntry	mEntryForQuality[1]	T3LightEnvInternalData::QualityEntry	mEntryForQuality[2]	T3LightEnvInternalData::QualityEntry	mEntryForQuality[3]	T3LightEnvInternalData::QualityEntry	mStationaryLightIndex	int32
+C	T3LightEnvInternalData::QualityEntry	1	7b69a8ca	mShadowLayer	uint32	mFlags	Flags
+C	T3LightEnvLOD	1	4474a3f4	mFlags	Flags
+C	T3LightProbeInternalData	1	c00f5e37	mEntryForQuality[0]	T3LightProbeInternalData::QualityEntry	mEntryForQuality[1]	T3LightProbeInternalData::QualityEntry	mEntryForQuality[2]	T3LightProbeInternalData::QualityEntry	mEntryForQuality[3]	T3LightProbeInternalData::QualityEntry
+C	T3LightProbeInternalData::QualityEntry	1	21ec816b	mShadowTextureScale	Vector3	mShadowTextureBias	Vector3
+C	T3MaterialBrushNormalImportParams	1	87cb39cb	mBrushRegionTexture	Symbol	mBrushIntensityTexture	Symbol	mBrushNormalTexture	Symbol	mBrushIntensityMin	float	mBrushIntensityMax	float
+C	T3MaterialEnlightenPrecomputeParams	1	def69078	mIndirectReflectivity	float	mIndirectTransparency	float
+C	T3MaterialParameter	1	1c786b0c	mName	Symbol	mPropertyType	int32	mValueType	int32	mFlags	uint32	mScalarOffset	int32	mPreShaderScalarOffset	int32	mNestedMaterialIndex	int32
+C	T3MaterialPassData	1	25aba2da	mPassType	int32	mBlendMode	int32	mMaterialCrc	uint64
+C	T3MaterialPreShader	1	fa790cfa	mValueType	int32	mFlags	uint32	mPreShaderOffset	int32	mScalarParameterOffset	int32
+C	T3MaterialRuntimeProperty	1	b8e217b7	mName	Symbol	mRuntimeName	Symbol
+C	T3MaterialStaticParameter	1	10353310	mName	Symbol	mNestedMaterialIndex	int32
+C	T3MaterialSwizzleParams	1	19fc790f	mSwizzle[0]	EnumT3MaterialSwizzleType	mSwizzle[1]	EnumT3MaterialSwizzleType	mSwizzle[2]	EnumT3MaterialSwizzleType	mSwizzle[3]	EnumT3MaterialSwizzleType
+C	T3MaterialTextureImport	1	bd9a602a	mImportType	int32	mTextureName	String	mImportPath	String	mSolidColor	Color	mhTexture	Handle<T3Texture>	mFlags	Flags	mScale	float
+C	T3MaterialTransform2D	1	dbf94b88	mParameterPrefix	Symbol	mFlags	uint32	mScalarOffset0	int32	mScalarOffset1	int32	mPreShaderScalarOffset0	int32	mPreShaderScalarOffset1	int32	mNestedMaterialIndex	int32
+C	T3MeshBoneEntry	1	95a5b517	mBoneName	Symbol	mBoundingBox	BoundingBox	mBoundingSphere	Sphere	mNumVerts	int32
+C	T3MeshBonePaletteEntry	1	95a5b517	mBoneName	Symbol	mBoundingBox	BoundingBox	mBoundingSphere	Sphere	mNumVerts	int32
+C	T3MeshBuffer	1	0aac596f	mResourceUsage	int32	mBufferUsage	int32	mIndexFormat	int32	mCount	uint32	mStride	uint32
+C	T3MeshLocalTransformEntry	1	9a944a79	mTransform	Transform	mCameraFacingType	int32
+C	T3MeshMaterial	1	877b9ded	mhMaterial	Handle<PropertySet>	mBaseMaterialName	Symbol	mLegacyRenderTextureProperty	Symbol	mBoundingBox	BoundingBox	mBoundingSphere	Sphere	mFlags	Flags
+C	T3MeshMaterialOverride	1	8cc7249d	mhOverrideMaterial	Handle<PropertySet>	mMaterialIndex	uint32
+C	T3MeshPropertyEntry	1	11cd939a	mIncludeFilter	String	mExcludeFilter	String	mhProperties	Handle<PropertySet>	mPriority	int32
+C	T3MeshTexCoordTransform	1	02c02193	mScale	Vector2	mOffset	Vector2
+C	T3MeshTexture	1	b1e3ec86	mTextureType	int32	mhTexture	Handle<T3Texture>	mNameSymbol	Symbol	mBoundingBox	BoundingBox	mBoundingSphere	Sphere	mMaxObjAreaPerUVArea	float	mAverageObjAreaPerUVArea	float
+C	T3MeshVertexState	1	1020e53d	mVertexCountPerInstance	uint32	mVertexBufferCount	uint32	mAttributeCount	uint32
+C	T3OverlayData	1	e14c98d3	mName	String	mSpriteObjects	DCArray<T3OverlayObjectData_Sprite>	mTextObjects	DCArray<T3OverlayObjectData_Text>	mParams	T3OverlayParams
+C	T3OverlayObjectData_Sprite	1	0c5df0cb	mName	Symbol	mParams	T3OverlaySpriteParams
+C	T3OverlayObjectData_Text	1	88325a5a	mName	Symbol	mParams	T3OverlayTextParams
+C	T3OverlayParams	1	1d4ffb23	mhBackgroundTexture	Handle<T3Texture>	mhChore	Handle<Chore>	mMinDisplayTime	float	mFadeTime	float
+C	T3OverlaySpriteParams	1	65b53cbd	mhSprite	Handle<ParticleSprite>	mInitialPosition	Vector2	mSize	Vector2	mAnimation	Symbol	mAnimationSpeed	float	mFlags	Flags
+C	T3OverlayTextParams	1	79067bf2	mhFont	Handle<Font>	mhDlg	Handle<Dlg>	mDlgNodeName	Symbol	mText	String	mInitialPosition	Vector2
+C	T3RenderStateBlock	1	886aca1c	mData	SArray<unsignedint,3>
+C	T3SamplerStateBlock	1	b2e3ceb0	mData	uint32
+C	T3Texture::RegionStreamHeader	1	5057ea61	mFaceIndex	int32	mMipIndex	int32	mMipCount	int32	mDataSize	int32	mPitch	int32	mSlicePitch	int32
+C	T3Texture::StreamHeader	1	9af4fc40	mRegionCount	int32	mAuxDataCount	int32	mTotalDataSize	int32
+C	T3ToonGradientRegion	1	19fae932	mColor	Color	mSize	float	mGradientSize	float
+C	T3VertexSampleDataBase	1	67c06db2	mNumVerts	int32	mVertSize	int32
+C	TaskOwner	1	764fdc8b	mTaskID	uint32
+C	TetrahedralMeshData	1	4311cc9c	mVersion	int32	mTetrahedraCount	int32	mVertexCount	int32
+C	TextAlignmentType	1	be54c208	mAlignmentType	int32
+C	TextBuffer::Line	1	f7db5ffa	mLength	int32
+C	TRange<float>	0	61f50745	min	float	max	float
+C	TRange<unsignedint>	0	5d79db41	min	uint32	max	uint32
+C	Transform	1	8e2ae740	mRot	Quaternion	mTrans	Vector3
+C	TRect<float>	0	376cab81	left	float	right	float	top	float	bottom	float
+C	Trigger	1	40d67239	mEnteredCallback	String	mExitedCallback	String	mTargetName	String	mbEnabled	bool
+C	UID::Generator	1	4d90da7f	miNextUniqueID	int32
+C	UID::Owner	1	eef37072	miUniqueID	int32
+P	uint16	0
+P	uint32	0
+P	uint64	0
+P	uint8	0
+P	unsigned__int64	0
+P	unsignedchar	0
+P	unsignedint	0
+P	unsignedlong	0
+P	unsignedshort	0
+C	Vector2	0	e19fcc02	x	float	y	float
+C	Vector3	0	ee2465bb	x	float	y	float	z	float
+C	Vector4	0	5ceac057	x	float	y	float	z	float	w	float
+C	WalkAnimator	1	d1424b8d	mPrevPos	Vector3	mPrevQuat	Quaternion	mIdleScaleRange	TRange<float>	mIdleForceStart	float
+C	WalkBoxes::Edge	1	8091c03f	mV1	int32	mV2	int32	mEdgeDest	int32	mEdgeDestEdge	int32	mEdgeDir	int32	mMaxRadius	float
+C	WalkBoxes::Tri	1	a71f4c85	mFootstepMaterial	SoundFootsteps::EnumMaterial	mFlags	Flags	mNormal	int32	mQuadBuddy	int32	mMaxRadius	float	mVerts	SArray<int,3>	mEdgeInfo	SArray<WalkBoxes::Edge,3>	mVertOffsets	SArray<int,3>	mVertScales	SArray<float,3>
+C	WalkBoxes::Vert	1	555de6eb	mFlags	Flags	mPos	Vector3
+C	ZTestFunction	1	99610a88	mZTestType	int32
+V	Agent	1	cf993b52	mName	String	mNameSymbol	Symbol	mhAgentProps	HandleLock<PropertySet>	mAgentTransientProps	PropertySet	mhRuntimeProps	HandleLock<PropertySet>	mbHidden	bool	mbReferenced	bool	mScriptLockCount	int32
+V	AgentMap	1	a1c5a44c	maAgents	Map<String,AgentMap::AgentMapEntry,less<String>>	mAltActorToAgentMap	Map<String,String,less<String>>
+V	AnimationConstraintParameters	1	15f5e40f	mbUseAnimationConstraints	bool
+V	AnimationConstraintParameters	1	2b9f2901	mUseAnimationConstraints	float	mUseSpineEcho	float	mLockToAnimLeftWrist	float	mLockToAnimRightWrist	float	mLockToNodeLeftWrist	float	mLockToNodeRightWrist	float	mUseLimitConstraints	float	mUseBoneLengthConstraints	float
+V	AnimationConstraintParameters	1	702a8b2c	mUseAnimationConstraints	float	mUseSpineEcho	float	mLockToAnimLeftWrist	float	mLockToAnimRightWrist	float	mStaticLockLeftWrist	float	mStaticLockRightWrist	float	mUseLimitConstraints	float	mUseBoneLengthConstraints	float
+V	BallJointKey	1	7293e3c7	mBoneLengthConstraint_Enabled	bool	mBoneLengthConstraint_RestRelative	bool	mBoneLengthConstraint_NodeInverseMass	float	mBoneLengthConstraint_ParentInverseMass	float	mAngleConstraint_Enabled	bool	mAngleConstraint_MaxBendAngle	float	mTranslationConstraint_Enabled	bool	mTranslationConstraint_ReferenceFrame	int32	mTranslationConstraint_MaxVelocity	float	mTranslationConstraint_MaxAcceleration	float	mRotationConstraint_Enabled	bool	mRotationConstraint_ReferenceFrame	int32	mRotationConstraint_MaxAngularVelocity	float	mRotationConstraint_MaxAngularAcceleration	float
+V	CorrespondencePoint	1	e25bd6e1	mFlags	Flags	mSteeringFlags	Flags	mfTime	float	mComment	String
+V	CorrespondencePoint	1	a5830567	mFlags	Flags	mSteeringFlags	Flags	mTransitionFlags	Flags	mfTime	float	mComment	String
+V	BlendGraphManager	1	29874b20	mfTransitionTime	float	mIdleAnimOrChore	AnimOrChore	mhFreewalkStartGraph	Handle<BlendGraph>	mhFreewalkLoopGraph	Handle<BlendGraph>	mhFreewalkStopGraph	Handle<BlendGraph>	mhChoredMovementStartGraph	Handle<BlendGraph>	mhChoredMovementLoopGraph	Handle<BlendGraph>	mhChoredMovementStopGraph	Handle<BlendGraph>	mVersion	int32
+V	BlendGraphManager	1	90468de9	mfTransitionTime	float	mIdleAnimOrChore	AnimOrChore	mhFreewalkStartGraph	Handle<BlendGraph>	mhFreewalkLoopGraph	Handle<BlendGraph>	mhFreewalkStopGraph	Handle<BlendGraph>	mVersion	int32	mbUseAlgorithmicHeadTurn	bool	mfMaxManualSteeringVelocityInDegrees	float	mfMinManualSteeringVelocityInDegrees	float	mfMaxLeanInPercentVelocity	float	mfMinLeanInPercentVelocity	float	mfWalkSpeedScale	float	mfRunSpeedScale	float
+V	BlendGraphManager	1	c2a615fe	mfTransitionTime	float	mIdleAnimOrChore	AnimOrChore	mhFreewalkStartGraph	Handle<BlendGraph>	mhFreewalkLoopGraph	Handle<BlendGraph>	mhFreewalkStopGraph	Handle<BlendGraph>	mhChoredMovementStartGraph	Handle<BlendGraph>	mhChoredMovementLoopGraph	Handle<BlendGraph>	mhChoredMovementStopGraph	Handle<BlendGraph>	mVersion	int32	mbUseAlgorithmicHeadTurn	bool	mfMaxManualSteeringVelocityInDegrees	float	mfMinManualSteeringVelocityInDegrees	float	mfMaxLeanInPercentVelocity	float	mfMinLeanInPercentVelocity	float	mfWalkSpeedScale	float	mfRunSpeedScale	float
+V	Camera	1	862c623b	mHFOV	float	mHFOVScale	float	mNearClip	float	mFarClip	float	mDOFNear	float	mDOFFar	float	mDOFNearRamp	float	mDOFFarRamp	float	mDOFNearMax	float	mDOFFarMax	float	mDOFDebug	float	mDOFCoverageBoost	float	mbDOFEnabled	bool	mFXColorActive	bool	mFXColor	Color	mFXColorOpacity	float	mFXLevelsActive	bool	mFXLevelsBlack	float	mFXLevelsWhite	float	mFXLevelsIntensity	float	mFXRadialBlurActive	bool	mFXRadialBlurInnerRadius	float	mFXRadialBlurOuterRadius	float	mFXRadialBlurIntensity	float	mFXRadialBlurTint	Color	mFXRadialBlurTintIntensity	float	mFXRadialBlurScale	float
+V	Camera	1	1682501c	mHFOV	float	mHFOVScale	float	mNearClip	float	mFarClip	float	mDOFNear	float	mDOFFar	float	mDOFNearRamp	float	mDOFFarRamp	float	mDOFNearMax	float	mDOFFarMax	float	mDOFDebug	float	mDOFCoverageBoost	float	mbDOFEnabled	bool	mUseHQDOF	bool	mUseBokeh	bool	mBokehBrightnessDeltaThreshold	float	mBokehBrightnessThreshold	float	mBokehBlurThreshold	float	mBokehMinSize	float	mBokehMaxSize	float	mBokehFalloff	float	mBokehAberrationOffsetsX	Vector3	mBokehAberrationOffsetsY	Vector3	mMaxBokehBufferVertexAmount	float	mFXColorActive	bool	mFXColor	Color	mFXColorOpacity	float	mFXLevelsActive	bool	mFXLevelsBlack	float	mFXLevelsWhite	float	mFXLevelsIntensity	float	mFXRadialBlurActive	bool	mFXRadialBlurInnerRadius	float	mFXRadialBlurOuterRadius	float	mFXRadialBlurIntensity	float	mFXRadialBlurTint	Color	mFXRadialBlurTintIntensity	float	mFXRadialBlurScale	float	mbHBAOEnabled	bool	mbHBAODebug	bool	mHBAORadius	float	mHBAOMaxRadiusPercent	float	mHBAOHemisphereBias	float	mHBAOIntensity	float	mHBAOOcclusionScale	float	mHBAOLuminanceScale	float	mHBAOMaxDistance	float	mHBAODistanceFalloff	float	mHBAONormalsType	EnumHBAOPerPixelNormals	mHBAOBlurQuality	EnumHBAOBlurQuality	mHBAOBlurSharpness	float	mHBAODeinterleaving	EnumHBAODeinterleaving	mAmbientHBAOColor	Color
+V	LogicGroup::LogicItem	1	ae1e2d6a	Baseclass_PropertySet	PropertySet	mName	String	mKeyNegateList	Map<Symbol,bool,less<Symbol>>	mKeyComparisonList	Map<Symbol,int,less<Symbol>>	mKeyActionList	Map<Symbol,int,less<Symbol>>
+V	SaveGame::AgentInfo	1	47ae4a3b	mAgentName	Symbol	mPosition	Vector3	mQuaternion	Quaternion	mbAttached	bool	mAttachedToAgent	Symbol	mAttachedToNode	Symbol
+V	Skeleton::Entry	1	e39efd15	mJointName	Symbol	mParentName	Symbol	mParentIndex	int32	mMirrorBoneName	Symbol	mMirrorBoneIndex	int32	mLocalPos	Vector3	mLocalQuat	Quaternion	mRestXform	Transform	mGlobalTranslationScale	Vector3	mLocalTranslationScale	Vector3	mAnimTranslationScale	Vector3	mResourceGroupMembership	Map<String,float,less<String>>	mConstraints	BoneContraints	mFlags	Flags
+V	T3MaterialParameter	1	f05c0246	mName	Symbol	mPropertyType	int32	mValueType	int32	mFlags	uint32	mScalarOffset[0]	int32	mScalarOffset[1]	int32	mPreShaderScalarOffset	int32	mNestedMaterialIndex	int32
+V	T3MaterialParameter	1	c9740a6e	mName	Symbol	mPropertyType	int32	mValueType	int32	mFlags	uint32	mScalarOffset[0]	int32	mScalarOffset[1]	int32	mScalarOffset[2]	int32	mScalarOffset[3]	int32	mPreShaderScalarOffset	int32	mNestedMaterialIndex	int32
+V	T3MaterialPreShader	1	25844d91	mValueType	int32	mPreShaderOffset	int32	mScalarParameterOffset[0]	int32	mScalarParameterOffset[1]	int32
+V	T3MaterialPreShader	1	3d1c8b8d	mValueType	int32	mPreShaderOffset	int32	mScalarParameterOffset[0]	int32	mScalarParameterOffset[1]	int32	mScalarParameterOffset[2]	int32	mScalarParameterOffset[3]	int32
+V	T3MaterialTransform2D	1	271a51c9	mParameterPrefix	Symbol	mScalarOffset0[0]	int32	mScalarOffset1[0]	int32	mScalarOffset0[1]	int32	mScalarOffset1[1]	int32	mPreShaderScalarOffset0	int32	mPreShaderScalarOffset1	int32	mNestedMaterialIndex	int32
+V	T3MaterialTransform2D	1	731436a0	mParameterPrefix	Symbol	mScalarOffset0[0]	int32	mScalarOffset1[0]	int32	mScalarOffset0[1]	int32	mScalarOffset1[1]	int32	mScalarOffset0[2]	int32	mScalarOffset1[2]	int32	mScalarOffset0[3]	int32	mScalarOffset1[3]	int32	mPreShaderScalarOffset0	int32	mPreShaderScalarOffset1	int32	mNestedMaterialIndex	int32
+V	T3MeshMaterial	1	4fdb2735	mhMaterial	Handle<PropertySet>	mBaseMaterialName	Symbol	mBoundingBox	BoundingBox	mBoundingSphere	Sphere	mFlags	Flags
+V	SoundEventNameBase	1	835d8bdf	mEventGuid	Symbol
+V	HingeJointKey	1	c745e652	mBoneLengthConstraint_Enabled	bool	mBoneLengthConstraint_RestRelative	bool	mBoneLengthConstraint_NodeInverseMass	float	mBoneLengthConstraint_ParentInverseMass	float	mAngleConstraint_Enabled	bool	mAngleConstraint_MaxBendInAngle	float	mAngleConstraint_MaxBendOutAngle	float	mTranslationConstraint_Enabled	bool	mTranslationConstraint_ReferenceFrame	int32	mTranslationConstraint_MaxVelocity	float	mTranslationConstraint_MaxAcceleration	float	mRotationConstraint_Enabled	bool	mRotationConstraint_ReferenceFrame	int32	mRotationConstraint_MaxAngularVelocity	float	mRotationConstraint_MaxAngularAcceleration	float
+V	LightInstance	1	52126a8e	mColor	Color	mIntensity	float	mDiffuseIntensity	float	mSpecularIntensity	float	mMaxDistance	float	mDimmer	float	mColorCorrection	float	mLightType	LightType	mGroups	Set<Symbol,less<Symbol>>	mbDynamicOnLightMap	bool
+V	TetrahedralMeshData	1	819d217c	mTetrahedraCount	int32	mVertexCount	int32
+V	LightProbeData	1	92c65a3b	mName	String	mVersion	int32	mTetrahedraCount	int32	mProbeCount	int32
+V	Localization::Language	1	a50cf1cc	mName	String	mDisplayText	String	mIndex	uint32	mFlags	Flags
+V	ParticleLODKey	1	2fd59b90	mCountScale	float	mDivisionScale	float	mLifeScale	float
+V	PathTo	1	e76d4eec	mEnablePathing	bool	mDistanceTraveled	float	mMaxPathLength	float	mRadius	float	mUseDir	Vector3
+V	PlaceableBallTwistJointKey	1	f2b05c4f	mBoneLengthConstraint__Enabled	bool	mBoneLengthConstraint_RestRelative	bool	mBoneLengthConstraint_NodeMobility	float	mBoneLengthConstraint_ParentMobility	float	mAngleConstraint__Enabled	bool	mAngleConstraint_MaxBendAngle	float	mAngleConstraint_MinTwistAngle	float	mAngleConstraint_MaxTwistAngle	float	mPlacementLockToAnimConstraint__Enabled	bool	mPlacementLockToAnimConstraint_LockMode	int32	mPlacementLockToAnimConstraint_Offset	Transform	mPlacementLockToNodeConstraint__Enabled	bool	mPlacementLockToNodeConstraint_Node	int32	mPlacementLockToNodeConstraint_LockMode	int32	mPlacementLockToNodeConstraint_Offset	Transform	mTranslationConstraint__Enabled	bool	mTranslationConstraint_ReferenceFrame	int32	mTranslationConstraint_MaxVelocity	float	mTranslationConstraint_MaxAcceleration	float	mRotationConstraint__Enabled	bool	mRotationConstraint_ReferenceFrame	int32	mRotationConstraint_MaxBendAngularVelocity	float	mRotationConstraint_MaxBendAngularAcceleration	float	mRotationConstraint_MaxTwistAngularVelocity	float	mRotationConstraint_MaxTwistAngularAcceleration	float
+V	PlaceableBallTwistJointKey	1	ec4862ca	mBoneLengthConstraint__Enabled	bool	mBoneLengthConstraint_RestRelative	bool	mBoneLengthConstraint_NodeMobility	float	mBoneLengthConstraint_ParentMobility	float	mAngleConstraint__Enabled	bool	mAngleConstraint_MaxBendAngle	float	mAngleConstraint_MinTwistAngle	float	mAngleConstraint_MaxTwistAngle	float	mPositionLockToAnimConstraint__Enabled	bool	mPositionLockToAnimConstraint_Node	int32	mPositionLockToAnimConstraint_Offset	Vector3	mPositionStaticLockConstraint__Enabled	bool	mPositionStaticLockConstraint_Node	int32	mPositionStaticLockConstraint_Offset	Vector3	mOrientationLockToAnimConstraint__Enabled	bool	mOrientationLockToAnimConstraint_Node	int32	mOrientationLockToAnimConstraint_Offset	Quaternion	mOrientationStaticLockConstraint__Enabled	bool	mOrientationStaticLockConstraint_Node	int32	mOrientationStaticLockConstraint_Offset	Quaternion	mTranslationConstraint__Enabled	bool	mTranslationConstraint_ReferenceFrame	int32	mTranslationConstraint_MaxVelocity	float	mTranslationConstraint_MaxAcceleration	float	mRotationConstraint__Enabled	bool	mRotationConstraint_ReferenceFrame	int32	mRotationConstraint_MaxBendAngularVelocity	float	mRotationConstraint_MaxBendAngularAcceleration	float	mRotationConstraint_MaxTwistAngularVelocity	float	mRotationConstraint_MaxTwistAngularAcceleration	float
+V	ResourceGroups	1	d3fc03ef	mGroups	Map<String,float,less<String>>
+V	T3LightEnvInternalData::QualityEntry	1	17f7839a	mhStaticShadowTexture	Handle<T3Texture>	mShadowLayer	uint32	mStaticShadowMapIndex	uint32
+V	T3LightEnvInternalData	1	62b7866b	mEntryForQuality[0]	T3LightEnvInternalData::QualityEntry	mEntryForQuality[1]	T3LightEnvInternalData::QualityEntry	mEntryForQuality[2]	T3LightEnvInternalData::QualityEntry	mStationaryLightIndex	int32
+V	T3LightProbeInternalData	1	606f6ba5	mEntryForQuality[0]	T3LightProbeInternalData::QualityEntry	mEntryForQuality[1]	T3LightProbeInternalData::QualityEntry	mEntryForQuality[2]	T3LightProbeInternalData::QualityEntry
+V	T3Texture::RegionStreamHeader	1	89c761ef	mFaceIndex	int32	mMipIndex	int32	mMipCount	int32	mDataSize	int32	mPitch	int32
+V	T3MaterialTextureImport	1	25a5e600	mImportType	int32	mTextureName	String	mImportPath	String	mSolidColor	Color	mhTexture	Handle<T3Texture>	mFlags	Flags	mScale	float	mBrushParams	T3MaterialBrushNormalImportParams
